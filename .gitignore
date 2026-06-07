@@ -2,3 +2,5 @@
 .env
 Overview.docx
 git.txt
+__pycache__
+
